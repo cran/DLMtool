@@ -63,7 +63,7 @@ and Walters (1992).
 See \code{\link[MSEtool]{Data-class}} for information on the \code{Data} object \cr
 
 
-\code{DDe}: Cat, Ind, L50, MaxAge, Mort, MPeff, vbK, vbLinf, vbt0, wla, wlb
+\code{DDe}: Cat, Ind, L50, MPeff, MaxAge, Mort, vbK, vbLinf, vbt0, wla, wlb
 }
 
 \section{Rendered Equations}{
@@ -77,7 +77,7 @@ DDes(1, Data=MSEtool::Atlantic_mackerel, plot=TRUE)
 DDe75(1, Data=MSEtool::Atlantic_mackerel, plot=TRUE)
 }
 \seealso{
-Other Delay-Difference MPs: 
-\code{\link{DD}()}
+Other Delay-Difference MPs:
+\code{\link[=DD]{DD()}}
 }
 \concept{Delay-Difference MPs}

@@ -79,7 +79,7 @@ surplus production given biomass
 See \code{\link[MSEtool]{Data-class}} for information on the \code{Data} object \cr
 
 
-\code{Rcontrol}: Abun, Cat, Dep, FMSY_M, Ind, L50, MaxAge, Mort, steep, vbK, vbLinf, vbt0, wla, wlb, Year
+\code{Rcontrol}: Abun, Cat, Dep, FMSY_M, Ind, L50, MaxAge, Mort, Year, steep, vbK, vbLinf, vbt0, wla, wlb
 }
 
 \section{Rendered Equations}{
@@ -95,12 +95,11 @@ Rcontrol2(1, Data=MSEtool::Atlantic_mackerel, plot=TRUE)
 Made-up for this package.
 }
 \seealso{
-Other Surplus production MPs: 
-\code{\link{Fadapt}()},
-\code{\link{SPMSY}()},
-\code{\link{SPSRA}()},
-\code{\link{SPmod}()},
-\code{\link{SPslope}()}
+Other Surplus production MPs:
+\code{\link[=Fadapt]{Fadapt()}},
+\code{\link[=SPSRA]{SPSRA()}},
+\code{\link[=SPmod]{SPmod()}},
+\code{\link[=SPslope]{SPslope()}}
 }
 \author{
 C. Walters and T. Carruthers

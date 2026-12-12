@@ -50,7 +50,7 @@ See \code{\link[MSEtool]{Data-class}} for information on the \code{Data} object 
 \code{SPSRA}: Cat, Dep, FMSY_M, L50, MaxAge, Mort, steep, vbK, vbLinf, vbt0, wla, wlb
 
 
-\code{SPSRA_ML}: CAL, Cat, Dep, FMSY_M, L50, Lbar, Lc, MaxAge, Mort, steep, vbK, vbLinf, vbt0, wla, wlb, Year
+\code{SPSRA_ML}: CAL, Cat, Dep, FMSY_M, L50, Lbar, Lc, MaxAge, Mort, Year, steep, vbK, vbLinf, vbt0, wla, wlb
 }
 
 \section{Rendered Equations}{
@@ -71,12 +71,11 @@ increase in the Schaefer model and implications for stock rebuilding. Can.
 J. Fish. Aquat. Sci. 58: 1871-1890.
 }
 \seealso{
-Other Surplus production MPs: 
-\code{\link{Fadapt}()},
-\code{\link{Rcontrol}()},
-\code{\link{SPMSY}()},
-\code{\link{SPmod}()},
-\code{\link{SPslope}()}
+Other Surplus production MPs:
+\code{\link[=Fadapt]{Fadapt()}},
+\code{\link[=Rcontrol]{Rcontrol()}},
+\code{\link[=SPmod]{SPmod()}},
+\code{\link[=SPslope]{SPslope()}}
 }
 \author{
 T. Carruthers
